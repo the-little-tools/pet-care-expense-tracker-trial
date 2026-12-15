@@ -1,4 +1,4 @@
-![Bilingual pet care and expense tracker Excel and Google Sheets template cover / 雙語寵物照護與支出追蹤表範本封面](docs/promo.png)
+![Bilingual pet care and expense tracker Excel template 雙語寵物照護與支出追蹤表範本](docs/promo.png)
 
 # Bilingual Pet Care & Expense Tracker — Excel & Google Sheets Template (Free Trial) / 雙語寵物照護與支出追蹤表範本（免費試用）
 
@@ -6,7 +6,7 @@ A bilingual (English / 繁體中文) Excel and Google Sheets template to track y
 
 一款雙語（English / 繁體中文）Excel 與 Google Sheets 範本，在同一份試算表中追蹤寵物的照護、健康紀錄與支出。本版本為免費試用版。
 
-Editable .xlsx file with no macros — open in Microsoft Excel or Google Sheets. / 可編輯 .xlsx 檔案，不含巨集——可用 Microsoft Excel 或 Google Sheets 開啟。
+Format: editable .xlsx spreadsheet, no macros — open in Microsoft Excel or Google Sheets. / 格式：可編輯 .xlsx 試算表，不含巨集，可用 Microsoft Excel 或 Google Sheets 開啟。
 
 ## Trial Version / 試用版
 
